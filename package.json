@@ -27,9 +27,13 @@
     "test": "vitest run"
   },
   "dependencies": {
-    "astro": "^7.2.9"
+    "astro": "^7.4.7"
   },
   "devDependencies": {
     "vitest": "^4.1.12"
+  },
+  "overrides": {
+    "css-select": "7.0.0",
+    "css-what": "8.1.0"
   }
 }
